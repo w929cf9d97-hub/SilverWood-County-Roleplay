@@ -1,0 +1,18 @@
+{
+  "name": "silverwood-county-roleplay-bot",
+  "version": "1.0.0",
+  "description": "Community, ticket, staff, moderation, and giveaway bot for SilverWood County Roleplay.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy-commands": "node src/deploy-commands.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
